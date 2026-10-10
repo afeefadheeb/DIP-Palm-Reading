@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+numpy
+Pillow
+python-dotenv
+pytest
+# Add your chosen LLM SDK and any optional vision/RAG packages after the team decides on a provider.
