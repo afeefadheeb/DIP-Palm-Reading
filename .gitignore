@@ -1,39 +1,32 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
+# Secrets - never commit real credentials
+.env
+.env.*
+!.env.example
 
 # Virtual environments
 .venv/
 venv/
 env/
 
-# Secrets and local configuration
-.env
-.env.*
-!.env.example
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
 
-# Editors / OS
-.vscode/
+# IDE / OS files
 .idea/
+.vscode/
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# Generated outputs
-outputs/
-logs/
+# Logs, notebooks, generated output
 *.log
+.ipynb_checkpoints/
+outputs/
+dist/
+build/
 
-# Sensitive data — do not commit real palm images or biometric templates
-data/raw/*
-data/participants/*
-data/templates/*
-!data/raw/.gitkeep
-!data/participants/.gitkeep
-!data/templates/.gitkeep
+# Private sample photos (palm images are personal data)
+data/samples/

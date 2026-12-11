@@ -1,7 +1,13 @@
-streamlit
-opencv-python
-numpy
-Pillow
-python-dotenv
-pytest
-# Add your chosen LLM SDK and any optional vision/RAG packages after the team decides on a provider.
+# Runtime dependencies for the Palm Reading app (Digital Image Processing, Assignment 1).
+# Python 3.10 - 3.12 (developed on 3.11 on Windows; verified in this repair on 3.12 on Linux).
+# Standard-library modules (os, re, json, time, base64, pathlib) are NOT listed.
+# Install:  pip install -r requirements.txt
+
+streamlit>=1.50,<2          # web interface (st.image(width="stretch") needs >= 1.50)
+mediapipe>=0.10.21,<0.11    # pretrained hand-landmark detector (models/hand_landmarker.task)
+opencv-contrib-python>=4.8,<5   # image processing (cv2). Same package MediaPipe depends on.
+numpy>=1.26,<3              # arrays
+scikit-image>=0.22,<1       # skeletonize() for thinning palm lines
+scikit-learn>=1.4,<2        # TF-IDF retrieval over the local knowledge base
+requests>=2.31,<3           # Gemini REST calls + one-time model download (optional AI features)
+python-dotenv>=1.0,<2       # optional: reads a local .env file (the app also works with real env variables)

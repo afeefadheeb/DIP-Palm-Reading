@@ -1,0 +1,11 @@
+# STARTER MATERIAL written during the project repair (Oct 2026).
+# The original knowledge files were NOT present in the supplied archive and could not be restored.
+# This file describes what the computer-vision part of the app does and does not do.
+# It contains no palmistry interpretation.
+TOPIC: How the image analysis works
+CATEGORY: computer_vision
+The program first finds the hand with a pretrained hand-landmark model (MediaPipe). If that model is not available, it uses a simpler skin-colour method, which is less reliable. It then cuts out the palm area, makes thin dark lines clearer with image filters (black-hat and thinning), and gives each long line a candidate name from its position and direction. These names are estimates made by simple rules, not proven identifications.
+---
+TOPIC: Image quality and detection limits
+CATEGORY: computer_vision
+Blurry, dark, very bright or low-resolution photos make thin lines hard to see. Shadows, jewellery, creases from bending the hand and busy backgrounds can create false lines or hide real ones. When the program cannot find a line in the expected area, it reports the line as not clearly detected and does not invent one. The line detector has not been tested against expert-labelled palm images, so its accuracy is unknown.

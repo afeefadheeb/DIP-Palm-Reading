@@ -1,0 +1,44 @@
+# STARTER MATERIAL written during the project repair (Oct 2026).
+# The original knowledge files were NOT present in the supplied archive and could not be restored.
+# Everything below is TRADITIONAL PALMISTRY (cultural / entertainment). It is NOT science.
+# It is not medical, psychological, financial or predictive advice. Palmistry schools disagree with each other.
+# Native-language versions are in the ta/ and si/ folders (same TOPIC keys).
+TOPIC: Heart line overview
+CATEGORY: traditional
+In traditional palmistry the heart line is the curved line in the upper palm, under the fingers. It is said to relate to feelings and how a person relates to others. A long, curved line is traditionally described as expressive and warm, while a short or straight line is described as more reserved. Different schools give different meanings.
+---
+TOPIC: Head line overview
+CATEGORY: traditional
+The head line is the line that runs across the middle of the palm. Traditionally it is linked to the way a person thinks and solves problems. A straight line is said to suggest a practical, step-by-step style, and a line that slopes downward is said to suggest an imaginative style. These are old beliefs, not measurements of intelligence.
+---
+TOPIC: Life line overview
+CATEGORY: traditional
+The life line is the curved line that wraps around the base of the thumb. Traditionally it is linked to energy, enthusiasm and big changes in life. It does not measure how long a person will live, and palmists commonly say that its length should not be used to predict lifespan or health.
+---
+TOPIC: Fate line overview
+CATEGORY: traditional
+The fate line, also called the career line, is a vertical line some people have in the middle of the palm. Traditionally it is linked to direction and responsibility in work. Many palms do not show it clearly. The app does not try to detect this line, so no reading of it is given.
+---
+TOPIC: Career and work
+CATEGORY: traditional
+Traditional palmists do not read career from one line only. They compare the head line, the fate line and the shape of the hand. For example, a clear head line is said to suggest focus, and a strong fate line is said to suggest a steady direction. This is a cultural belief and cannot guide career choices.
+---
+TOPIC: Money and finances
+CATEGORY: traditional
+In some traditions, clear and well-marked lines are linked to a careful attitude towards money. This is only a traditional belief for entertainment. Palmistry cannot predict income, wealth or financial results, and it should never be used for money decisions.
+---
+TOPIC: Relationships and love
+CATEGORY: traditional
+Traditional palmistry links the heart line to emotional style in relationships. Small marks near the edge of the palm are sometimes called relationship lines, but palmists disagree about them, and the app does not read them. A palm reading cannot say whether a relationship will last.
+---
+TOPIC: Left hand versus right hand
+CATEGORY: traditional
+Many palmists compare the two hands. A common teaching says one hand shows inborn tendencies and the other shows how life experience has changed them. Schools disagree about which hand is which, and some link it to the dominant hand. Differences between the hands are often small and can come from photo angle and light.
+---
+TOPIC: Line depth and clarity
+CATEGORY: traditional
+Traditionally, deep, clear lines are described as strong themes, and faint or broken lines as gentle or changing ones. In a photo, how clear a line looks also depends on light, focus, skin dryness and camera quality, so the app treats clarity as a weak signal only.
+---
+TOPIC: Limits and honesty
+CATEGORY: limits
+Palmistry is a traditional belief system and is not science. There is no reliable evidence that palm lines can predict personality, health, money or the future. The line names in this app are estimates from a simple computer program and may be wrong. Please use the reading for fun and reflection only, and never for medical, legal or financial decisions.

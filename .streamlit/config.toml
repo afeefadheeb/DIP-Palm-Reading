@@ -1,0 +1,6 @@
+[theme]
+base = "dark"
+
+[server]
+# Upload limit in MB. MUST equal MAX_UPLOAD_BYTES in src/preprocessing.py (a test checks this).
+maxUploadSize = 20
